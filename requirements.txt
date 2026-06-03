@@ -1,0 +1,6 @@
+# Dependinte pentru transcriere (Python 3)
+# Instaleaza cu:  pip install -r requirements.txt
+faster-whisper>=1.2.1
+
+# Pentru a face executabilul .exe (optional):
+pyinstaller>=6.0

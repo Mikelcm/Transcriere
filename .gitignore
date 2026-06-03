@@ -1,0 +1,26 @@
+# Artefacte build PyInstaller
+build/
+dist/
+*.spec
+
+# Setari locale Claude Code
+.claude/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Fisiere audio/video (date personale - NU se urca)
+*.mp4
+*.mp3
+*.wav
+*.m4a
+*.mov
+*.aac
+*.flac
+*.ogg
+*.webm
+
+# Transcrieri (date personale ale intervievatilor - NU se urca)
+*.txt
+!requirements.txt
